@@ -5,49 +5,52 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="referrer" content="no-referrer">
   <meta name="theme-color" content="#142622">
-  <title>Политика конфиденциальности игры «Блоки — головоломка с уровнями» для Android</title>
+  <title>Блоки — головоломка с уровнями · Политика конфиденциальности / Privacy Policy</title>
   <style>
-    :root {
-      color-scheme: dark;
-      background: #142622;
-      color: #f5f4e9;
-      font: 110%/1.58 system-ui, sans-serif;
-    }
+    :root { color-scheme: dark; background: #142622; color: #f5f4e9; font: 110%/1.58 system-ui, sans-serif; }
     body { max-width: 40rem; margin: auto; padding: 2rem clamp(1rem, 5vw, 3rem) 4rem; }
-    header { color: #83f0d7; font-weight: 650; }
-    h1, h2, a { overflow-wrap: anywhere; hyphens: auto; }
-    h1 { font-size: clamp(1.48rem, 6vw, 2.4rem); line-height: 1.15; margin: 1.4rem 0 .6rem; }
-    h2 { font-size: 1.22rem; line-height: 1.3; margin: 1.8rem 0 .5rem; }
-    p { margin: .55rem 0 1rem; }
-    .date, footer { font-size: .9rem; color: #b7d0c8; }
+    h1 { font-size: clamp(1.6rem, 6vw, 2.4rem); line-height: 1.15; }
+    h2 { font-size: 1.2rem; margin: 1.6rem 0 .4rem; }
+    p { margin: .4rem 0 .8rem; }
+    h1, a { overflow-wrap: anywhere; }
     a { color: #83f0d7; text-underline-offset: .17em; }
     a:focus-visible { outline: 3px solid #ffda92; outline-offset: 3px; }
-    footer { border-top: 1px solid #3a554e; margin-top: 2rem; padding-top: 1rem; }
-    @media print { :root, header, .date, a, footer { color: #111; background: white; } }
+    time { color: #b7d0c8; }
+    nav a + a { margin-inline-start: 1rem; }
+    @supports selector(main:has(:target)) {
+      #en { display: none; }
+      #en:target { display: block; }
+      main:has(#en:target) #ru { display: none; }
+    }
   </style>
 </head>
 <body>
-  <header>Блоки — головоломка с уровнями · Android</header>
+  <nav aria-label="Язык / Language"><a href="#ru" lang="ru">Русский</a> <a href="#en" lang="en">English</a></nav>
   <main>
-    <h1>Политика конфиденциальности</h1>
-    <p class="date">Редакция от <time datetime="2026-12-08">8 декабря 2026 года</time></p>
-    <p>В «Блоки» можно играть без регистрации. Прогресс хранится на устройстве. Для показа рекламы за игровые бонусы в игру встроен рекламный модуль Яндекса.</p>
-
-    <h2>Что сохраняет игра</h2>
-    <p>Чтобы вы могли продолжить партию, игра хранит текущую и предыдущую копии сохранения в закрытом хранилище приложения. В них входят состояние поля, пройденные уровни, звёзды, рекорды, жизни, подсказки, история вызовов дня и настройки. Игра не отправляет эти сохранения разработчику или рекламной сети.</p>
-    <p>Игра использует дату и время устройства для выбора ежедневного задания и восстановления жизней. При показе анимаций она учитывает системные настройки Android.</p>
-    <p>Сохранения остаются на устройстве, пока вы не удалите игру или не очистите её данные. Для очистки откройте настройки Android, выберите «Приложения» → «Блоки» → «Хранилище» → «Удалить данные». Названия пунктов могут отличаться. После очистки восстановить прогресс в игре нельзя.</p>
-
-    <h2>Что получает Яндекс</h2>
-    <p>Просмотр рекламы добровольный. Когда вы открываете игру или возвращаетесь в неё, модуль Yandex Mobile Ads может заранее запросить объявление. Поэтому данные могут передаваться и до того, как вы решите посмотреть рекламу.</p>
-    <p>Модуль может передавать Яндексу доступные идентификаторы устройства, в том числе рекламный идентификатор Android. При сетевом запросе Яндексу также виден IP-адрес. Эти сведения используются для подбора и показа рекламы и оценки её эффективности. Модуль шифрует данные при передаче по HTTPS с использованием TLS. Игра не запрашивает доступ к геолокации устройства.</p>
-    <p>В настройках конфиденциальности Android можно сбросить или удалить рекламный идентификатор. Доступные действия зависят от версии системы. <a href="https://support.google.com/googleplay/android-developer/answer/6048248?hl=ru">Инструкция Google</a>.</p>
-    <p>Удаление игры не стирает данные, которые Яндекс уже получил. Яндекс хранит их в течение срока, необходимого для целей обработки или соблюдения закона. О составе данных рассказывает <a href="https://ads.yandex.com/helpcenter/ru/dev/android/app-privacy-android">документация рекламного модуля</a>. Порядок обращения за доступом к данным и их удалением указан в <a href="https://yandex.ru/legal/confidential/ru/">политике конфиденциальности Яндекса</a>.</p>
-
-    <h2>Как связаться с разработчиком</h2>
-    <p>По вопросам о данных и для запроса на удаление переписки напишите на <a href="mailto:daniil.kozhenov@gmail.com">daniil.kozhenov@gmail.com</a>.</p>
-    <p>Если вы пишете в поддержку, разработчик получает ваш адрес электронной почты, текст и вложения. Они нужны для ответа и решения описанной проблемы. Переписка хранится в почтовом ящике поддержки на время работы с обращением и удаляется, когда больше не нужна, если закон не требует её сохранить. Не присылайте пароли и коды подтверждения.</p>
+    <section id="ru" lang="ru">
+      <h1>Политика конфиденциальности</h1>
+      <p>«Блоки — головоломка с уровнями» для Android · <time datetime="2026-12-09">9 декабря 2026 года</time></p>
+      <h2>Игровые данные</h2>
+      <p>Можно играть без регистрации. Игра хранит прогресс, рекорды и настройки в закрытом хранилище приложения на устройстве. Чтобы удалить их, очистите данные приложения в настройках Android или удалите игру.</p>
+      <h2>Реклама</h2>
+      <p>Игра использует Yandex Mobile Ads для рекламы за игровые бонусы. При открытии игры или возврате в неё модуль может запросить объявление ещё до того, как вы решите его посмотреть.</p>
+      <p>Яндекс получает ваш IP-адрес и может получать идентификаторы устройства, включая рекламный идентификатор Android. Эти данные передаются по HTTPS. Яндекс использует их, чтобы подбирать и показывать объявления и оценивать их эффективность.</p>
+      <p>Яндекс хранит рекламные данные, пока они нужны для этих целей или их хранения требует закон. Порядок запроса на удаление описан в <a href="https://yandex.ru/legal/confidential/ru/">политике конфиденциальности Яндекса</a>.</p>
+      <h2>Связь с разработчиком</h2>
+      <p>По вопросам о данных и с просьбой удалить переписку пишите на <a href="mailto:daniil.kozhenov@gmail.com">daniil.kozhenov@gmail.com</a>. Разработчик использует ваш адрес, сообщение и вложения для ответа. Переписка удаляется, когда она больше не нужна для решения вашего вопроса, если закон не требует её сохранить.</p>
+    </section>
+    <section id="en" lang="en">
+      <h1>Privacy Policy</h1>
+      <p><span lang="ru">Блоки — головоломка с уровнями</span> (Bloki) for Android · <time datetime="2026-12-09">9 December 2026</time></p>
+      <h2>Game data</h2>
+      <p>You can play without an account. The game saves your progress, high scores and settings in private app storage on your device. To delete them, clear the app’s storage in Android settings or uninstall the game.</p>
+      <h2>Advertising</h2>
+      <p>The game uses Yandex Mobile Ads to offer ads for in-game rewards. When you open or return to the game, it may request an ad before you choose to watch one.</p>
+      <p>Yandex receives your IP address and may receive device identifiers, including your Android advertising ID. This data is sent over HTTPS. Yandex uses it to select and show ads and measure their performance.</p>
+      <p>Yandex keeps ad data for as long as needed for these purposes or as required by law. <a href="https://yandex.com/legal/confidential/en/">Yandex’s privacy policy</a> explains how to request deletion.</p>
+      <h2>Contact the developer</h2>
+      <p>For privacy questions or to ask the developer to delete your emails, write to <a href="mailto:daniil.kozhenov@gmail.com">daniil.kozhenov@gmail.com</a>. The developer uses your email address, message and attachments to reply. Emails are deleted once they are no longer needed to handle your request, unless the law requires keeping them.</p>
+    </section>
   </main>
-  <footer>«Блоки — головоломка с уровнями» для Android · ru.blockpuzzle</footer>
 </body>
 </html>
