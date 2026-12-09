@@ -33,11 +33,14 @@
       <h2>Игровые данные</h2>
       <p>Можно играть без регистрации. Игра хранит прогресс, рекорды и настройки в закрытом хранилище приложения на устройстве. Чтобы удалить их, очистите данные приложения в настройках Android или удалите игру.</p>
       <h2>Статистика использования и сбоев</h2>
-      <p>В версии 0.42 с включённой AppMetrica игра передаёт Яндексу сведения о первом запуске, времени и длительности сеансов. Так разработчик узнаёт, сколько людей открывают игру и возвращаются в неё.</p>
+      <p>Начиная с версии 0.42, в сборках с включённой AppMetrica игра передаёт Яндексу сведения о первом запуске, времени и длительности сеансов. Так разработчик узнаёт, сколько людей открывают игру и возвращаются в неё.</p>
       <p>Для этих отчётов AppMetrica использует собственные идентификаторы устройства и установки. Сервис также получает версию игры и Android, модель устройства и технические сведения о сбоях. По IP-адресу сервис определяет страну. Координаты устройства и рекламный идентификатор Android для этой статистики игра не передаёт.</p>
       <p>Игра не отправляет в AppMetrica ваши ходы, результаты или сохранённые партии. Очистка данных игры удаляет сохранение на устройстве. Об обработке уже переданной статистики см. <a href="https://yandex.ru/legal/metrica_termsofuse/ru/">условия AppMetrica</a>. По вопросам об этих данных можно написать разработчику по адресу ниже.</p>
+      <h2>Уведомления</h2>
+      <p>Уведомления можно включить в настройках игры или принять предложение пополнить жизни между партиями. После вашего согласия игра регистрирует эту установку в Google Firebase Cloud Messaging и подписывает её на новости. Для доставки Google использует идентификатор установки и токен — адрес для сообщений.</p>
+      <p>Firebase также получает версию игры и технические сведения, включая модель устройства, версию Android, источник установки и версии библиотек Firebase. Если выключить уведомления в игре, она запросит отписку и удаление токена, когда будет доступна сеть. <a href="https://firebase.google.com/support/privacy#data_processing_information">Как Firebase обрабатывает и хранит данные</a>.</p>
       <h2>Реклама</h2>
-      <p>В закрытых версиях 0.41 и 0.42 игра выдаёт бонусы на устройстве. В этих версиях нет рекламного модуля и запросов на показ рекламы.</p>
+      <p>В закрытых версиях с 0.41 по 0.45 игра выдаёт бонусы на устройстве. В этих версиях нет рекламного модуля и запросов на показ рекламы.</p>
       <p>В предыдущих версиях с Yandex Mobile Ads модуль может запрашивать объявления при открытии игры или возврате в неё, ещё до того, как вы решите посмотреть рекламу.</p>
       <p>С такими запросами Яндекс получает ваш IP-адрес и может получать идентификаторы устройства, включая рекламный идентификатор Android. Эти данные передаются по HTTPS для подбора и показа объявлений и оценки их эффективности.</p>
       <p>Яндекс хранит рекламные данные, пока они нужны для этих целей или их хранения требует закон. Порядок запроса на удаление описан в <a href="https://yandex.ru/legal/confidential/ru/">политике конфиденциальности Яндекса</a>.</p>
@@ -50,11 +53,14 @@
       <h2>Game data</h2>
       <p>You can play without an account. The game saves your progress, high scores and settings in private app storage on your device. To delete them, clear the app’s storage in Android settings or uninstall the game.</p>
       <h2>Usage and crash statistics</h2>
-      <p>In version 0.42 with AppMetrica enabled, the game sends Yandex information about first launches, session times and session duration. These reports help the developer understand how many people open the game and come back.</p>
+      <p>Starting with version 0.42, builds with AppMetrica enabled send Yandex information about first launches, session times and session duration. These reports help the developer understand how many people open the game and come back.</p>
       <p>AppMetrica uses its own device and installation identifiers for these reports. It also receives the game version, Android version, device model and technical details about crashes. It uses your IP address to determine your country. The game does not send your device coordinates or Android advertising ID for these statistics.</p>
       <p>The game does not send your moves, scores or saved games to AppMetrica. Clearing the app’s storage deletes your saved game on the device. The <a href="https://yandex.com/legal/metrica_termsofuse/en/">AppMetrica terms</a> describe how previously transmitted data is handled. You can contact the developer about this data using the address below.</p>
+      <h2>Notifications</h2>
+      <p>You can turn on notifications in the game settings or accept the offer to refill your lives between games. Once you opt in, the game registers your installation with Google Firebase Cloud Messaging and subscribes it to game news. Google uses an installation ID and a token that serves as the delivery address.</p>
+      <p>Firebase also receives the game version and technical information including your device model, Android version, installation source and Firebase library versions. If you turn off notifications in the game, it asks Firebase to unsubscribe your installation and delete its token when a network connection is available. <a href="https://firebase.google.com/support/privacy#data_processing_information">How Firebase handles and retains data</a>.</p>
       <h2>Advertising</h2>
-      <p>Closed test versions 0.41 and 0.42 grant rewards on your device. They have no advertising SDK and send no ad requests.</p>
+      <p>Closed test versions 0.41 through 0.45 grant rewards on your device. They have no advertising SDK and send no ad requests.</p>
       <p>Earlier versions that include Yandex Mobile Ads may request an ad when you open or return to the game, before you choose to watch one.</p>
       <p>With those requests, Yandex receives your IP address and may receive device identifiers, including your Android advertising ID. This data is sent over HTTPS to select and show ads and measure their performance.</p>
       <p>Yandex keeps ad data for as long as needed for these purposes or as required by law. <a href="https://yandex.com/legal/confidential/en/">Yandex’s privacy policy</a> explains how to request deletion.</p>
